@@ -1,6 +1,9 @@
 # Lucent Glass
 
-A glass theme for Obsidian. Panels of frosted glass over a soft, lit background, a clear selection indicator, and calm, quick motion. Works on desktop, phone and tablet, in dark and light mode.
+> [!IMPORTANT]
+> **For the full theme, install the companion plugin Lucent Glass Studio** ([Obsidian community plugins](https://community.obsidian.md/plugins/lucent-glass-studio) · [GitHub](https://github.com/4-Humans/lucent-glass-studio)). The plugin switches the looks (Glass and Monolith, dark, light and white) and holds all the theme's settings. Without it the theme works in its basic Glass look, dark or light with Obsidian's mode, with the recommended settings.
+
+A glass theme for Obsidian, made first of all for the desktop. Panels of frosted glass over a soft, lit background, a clear selection indicator, and calm, quick motion. It also works on phone and tablet.
 
 ![Lucent Glass, Glass dark](screenshots/glass-dark.png)
 
@@ -9,16 +12,14 @@ A glass theme for Obsidian. Panels of frosted glass over a soft, lit background,
 | Glass · dark | Glass · light |
 | --- | --- |
 | ![Glass dark](screenshots/glass-dark.png) | ![Glass light](screenshots/glass-light.png) |
-| **Monolith · dark** | **Monolith · light** |
-| ![Monolith dark](screenshots/monolith-dark.png) | ![Monolith light](screenshots/monolith-light.png) |
-
-On a phone:
-
-<img src="screenshots/phone.png" alt="Lucent Glass on a phone" width="320">
+| **Glass · white** | **Monolith · dark** |
+| ![Glass white](screenshots/glass-white.png) | ![Monolith dark](screenshots/monolith-dark.png) |
+| **Monolith · light** | |
+| ![Monolith light](screenshots/monolith-light.png) | |
 
 - **Glass.** Every panel is its own sheet of glass over the background.
 - **Monolith.** One milky sheet holds the whole window, with fewer edges.
-- **Dark and light.** Each look follows Obsidian's dark or light mode.
+- **Dark, light and white.** Each look follows Obsidian's dark or light mode; Glass also has a white look.
 - **A consistent look throughout Obsidian.** Sidebars, tabs, notes, menus, the command palette, settings, modals, the graph, canvas, Bases, callouts, tables and code.
 - **Phone and tablet.** Bigger touch targets, sheets that slide up from the bottom and a tidy settings screen.
 
