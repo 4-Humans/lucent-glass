@@ -1,6 +1,6 @@
 # Lucent Glass
 
-A glass theme for Obsidian. Panels of frosted glass over a soft, lit background, a clear mark on the selected item, and calm, quick motion. Works on desktop, phone and tablet, in dark and light mode.
+A glass theme for Obsidian. Panels of frosted glass over a soft, lit background, a clear selection indicator, and calm, quick motion. Works on desktop, phone and tablet, in dark and light mode.
 
 ![Lucent Glass, Glass dark](screenshots/glass-dark.png)
 
@@ -19,12 +19,14 @@ On a phone:
 - **Glass.** Every panel is its own sheet of glass over the background.
 - **Monolith.** One milky sheet holds the whole window, with fewer edges.
 - **Dark and light.** Each look follows Obsidian's dark or light mode.
-- **Everything in one style.** Sidebars, tabs, notes, menus, the command palette, settings, modals, the graph, canvas, Bases, callouts, tables and code.
+- **A consistent look throughout Obsidian.** Sidebars, tabs, notes, menus, the command palette, settings, modals, the graph, canvas, Bases, callouts, tables and code.
 - **Phone and tablet.** Bigger touch targets, sheets that slide up from the bottom and a tidy settings screen.
 
 ## Fine-tuning with Lucent Glass Studio
 
-The companion plugin [Lucent Glass Studio](https://github.com/4-Humans/lucent-glass-studio) gives the theme its settings: five looks and twelve ready sets, the density and colour of the glass, the background (including a picture from your vault), how the selected item is marked, the accent colour, dividers, toggles, window buttons and motion, with a switch for less motion. Every setting starts from our advice and goes back to it in one press.
+The companion plugin [Lucent Glass Studio](https://github.com/4-Humans/lucent-glass-studio) gives the theme its settings: five looks and twelve presets, the density and colour of the glass, the background (including a picture from your vault), how the selected item is marked, the accent colour, dividers, toggles, window buttons and motion, with a switch for less motion. Each setting has a recommended default that you can restore with one click.
+
+The theme works on its own too: without the plugin it shows the Glass look, dark or light with Obsidian's mode.
 
 ## Install
 
@@ -32,12 +34,14 @@ The companion plugin [Lucent Glass Studio](https://github.com/4-Humans/lucent-gl
 2. Find **Lucent Glass**, install it and press **Use**.
 3. Optional: install **Lucent Glass Studio** from **Settings → Community plugins** to fine-tune the theme.
 
+Until the theme appears in the community catalog, install it by hand: download `theme.css` and `manifest.json` from the [latest release](https://github.com/4-Humans/lucent-glass/releases/latest) into `.obsidian/themes/Lucent Glass/` in your vault, then choose **Lucent Glass** in **Settings → Appearance → Themes**.
+
 Requires Obsidian 1.15 or newer.
 
 ## Good to know
 
 - **Fonts.** The theme uses Inter, which comes with Obsidian, and your system font on macOS and iOS. It loads nothing from the network.
-- **CSS snippets.** The theme keeps `!important` to a handful of places where Obsidian itself uses it, so your own snippets can override the theme.
+- **CSS snippets.** The theme uses `!important` in only nine declarations.
 
 ## Changes
 
