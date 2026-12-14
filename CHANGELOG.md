@@ -2,6 +2,10 @@
 
 What changed in each version of Lucent Glass, newest first. The same notes are on the [Releases](https://github.com/4-Humans/lucent-glass/releases) page.
 
+## 0.4.4 (2026-12-14)
+
+- **A known tag in the weight helpers.** The helper that keeps a rule's weight now names a real element (`svg`) instead of an unknown one, so the directory's CSS check no longer warns. It looks the same as before.
+
 ## 0.4.3 (2026-12-14)
 
 The stylesheet now follows every CSS check of Obsidian's theme directory except the file size. It looks the same as before.

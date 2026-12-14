@@ -1,4 +1,4 @@
-/*! Lucent Glass 0.4.3, a theme for Obsidian by 4 Humans (https://4humans.io). Apache License 2.0, see LICENSE and NOTICE.
+/*! Lucent Glass 0.4.4, a theme for Obsidian by 4 Humans (https://4humans.io). Apache License 2.0, see LICENSE and NOTICE.
 All icons in this file are drawn by 4 Humans. */
 
 @property --lg-ga {
@@ -2815,7 +2815,7 @@ body .canvas-card-menu .canvas-card-menu-button {
   position: relative;
 }
 
-body .canvas-card-menu .canvas-card-menu-button.lg-m-note-btn:not(lg-z)::after {
+body .canvas-card-menu .canvas-card-menu-button.lg-m-note-btn:not(svg)::after {
   content: "";
   position: absolute;
   left: 50%;
@@ -2830,12 +2830,12 @@ body .canvas-card-menu .canvas-card-menu-button.lg-m-note-btn:not(lg-z)::after {
   transition: inherit;
 }
 
-body .canvas-card-menu .canvas-card-menu-button.lg-m-note-btn:not(lg-z):is(:hover,.lg-hover-demo)::after {
+body .canvas-card-menu .canvas-card-menu-button.lg-m-note-btn:not(svg):is(:hover,.lg-hover-demo)::after {
   transform: scale(1.2);
   animation: lg-shelf-spring .65s both;
 }
 
-body.lg-less-motion .canvas-card-menu .canvas-card-menu-button.lg-m-note-btn:not(lg-z):hover::after {
+body.lg-less-motion .canvas-card-menu .canvas-card-menu-button.lg-m-note-btn:not(svg):hover::after {
   animation: none;
 }
 
@@ -6271,7 +6271,7 @@ body .setting-item.mod-action.lg-danger .setting-item-name {
   color: var(--text-error);
 }
 
-body:is(.theme-dark,.theme-light):is(.theme-dark,.theme-light):is(.theme-dark,.theme-light):is(.theme-dark,.theme-light) .setting-group .setting-items.lg-m-no-ctl:not(lg-z),
+body:is(.theme-dark,.theme-light):is(.theme-dark,.theme-light):is(.theme-dark,.theme-light):is(.theme-dark,.theme-light) .setting-group .setting-items.lg-m-no-ctl:not(svg),
 body.is-mobile:is(.theme-dark,.theme-light):is(.theme-dark,.theme-light):is(.theme-dark,.theme-light):is(.theme-dark,.theme-light) .modal.mod-settings .vertical-tab-header-group-items {
   background-color: transparent;
   box-shadow: var(--lg-ph-well-sh);
@@ -6545,7 +6545,7 @@ body:is(:is(.is-phone,.is-tablet),:not(.is-mobile)):is(:is(.is-phone,.is-tablet)
   transition: scale var(--lg-fold-out,250ms) ease-in;
 }
 
-body:is(:is(.is-phone,.is-tablet),:not(.is-mobile)):is(:is(.is-phone,.is-tablet),:not(.is-mobile)):is(.theme-dark,.theme-light) .modal.mod-settings .modal-button-container.lg-m-has-cta:not(lg-z)>button:not(.mod-cancel):not(.mod-cta):not(.mod-warning):not(.mod-destructive):not(.clickable-icon) {
+body:is(:is(.is-phone,.is-tablet),:not(.is-mobile)):is(:is(.is-phone,.is-tablet),:not(.is-mobile)):is(.theme-dark,.theme-light) .modal.mod-settings .modal-button-container.lg-m-has-cta:not(svg)>button:not(.mod-cancel):not(.mod-cta):not(.mod-warning):not(.mod-destructive):not(.clickable-icon) {
   background-color: var(--lg-win-max);
   background-image: none;
   box-shadow: none;
@@ -6594,7 +6594,7 @@ body:is(.is-phone,.is-tablet).lg-gw-uphold:not(.lg-gw-up) .gistwise-panel.is-pho
   visibility: hidden;
 }
 
-body:is(:is(.is-phone,.is-tablet),:not(.is-mobile)):is(:is(.is-phone,.is-tablet),:not(.is-mobile)):is(.theme-dark,.theme-light) .modal.mod-settings .modal-button-container.lg-m-has-plain:not(lg-z.lg-z.lg-z)>button.mod-cta {
+body:is(:is(.is-phone,.is-tablet),:not(.is-mobile)):is(:is(.is-phone,.is-tablet),:not(.is-mobile)):is(.theme-dark,.theme-light) .modal.mod-settings .modal-button-container.lg-m-has-plain:not(svg.lg-z.lg-z)>button.mod-cta {
   background-color: hsl(212 96% 57%);
   background-image: none;
   color: #fff;
@@ -6603,17 +6603,17 @@ body:is(:is(.is-phone,.is-tablet),:not(.is-mobile)):is(:is(.is-phone,.is-tablet)
   box-shadow: none;
 }
 
-body.theme-light:is(:is(.is-phone,.is-tablet),:not(.is-mobile)):is(:is(.is-phone,.is-tablet),:not(.is-mobile)) .modal.mod-settings .modal-button-container.lg-m-has-plain:not(lg-z.lg-z.lg-z)>button.mod-cta {
+body.theme-light:is(:is(.is-phone,.is-tablet),:not(.is-mobile)):is(:is(.is-phone,.is-tablet),:not(.is-mobile)) .modal.mod-settings .modal-button-container.lg-m-has-plain:not(svg.lg-z.lg-z)>button.mod-cta {
   background-color: hsl(213 92% 46%);
 }
 
-body:is(.theme-dark,.theme-light):not(#lg-n) :is(button.mod-cta:not(.mod-destructive):not(.mod-warning), .modal.mod-settings .setting-item-control>button:not(.mod-cta):not(.mod-warning):not(.mod-destructive):not(.clickable-icon), .modal.mod-settings .modal-button-container.lg-m-has-cta:not(lg-z)>button:not(.mod-cancel):not(.mod-warning):not(.mod-destructive):not(.clickable-icon), .graph-controls .setting-item-control>button:not(.clickable-icon):not(.mod-destructive):not(.mod-warning),.graph-controls .graph-color-button-container>button) {
+body:is(.theme-dark,.theme-light):not(#lg-n) :is(button.mod-cta:not(.mod-destructive):not(.mod-warning), .modal.mod-settings .setting-item-control>button:not(.mod-cta):not(.mod-warning):not(.mod-destructive):not(.clickable-icon), .modal.mod-settings .modal-button-container.lg-m-has-cta:not(svg)>button:not(.mod-cancel):not(.mod-warning):not(.mod-destructive):not(.clickable-icon), .graph-controls .setting-item-control>button:not(.clickable-icon):not(.mod-destructive):not(.mod-warning),.graph-controls .graph-color-button-container>button) {
   background-image: linear-gradient(to bottom,rgb(255 255 255 / .22),rgb(255 255 255 / 0) 55%,rgb(0 0 0 / .08));
   box-shadow: inset 0 1px 0 rgb(255 255 255 / .55),inset 0 -2px 0 rgb(0 0 0 / .16),0 1px 1px rgb(0 0 0 / .18),0 4px 8px -2px rgb(0 0 0 / .28),0 10px 18px -8px rgb(0 0 0 / .32);
   translate: 0 -1px;
 }
 
-body:is(.theme-dark,.theme-light):not(#lg-n) :is(button.mod-cta:not(.mod-destructive):not(.mod-warning), .modal.mod-settings .setting-item-control>button:not(.mod-cta):not(.mod-warning):not(.mod-destructive):not(.clickable-icon), .modal.mod-settings .modal-button-container.lg-m-has-cta:not(lg-z)>button:not(.mod-cancel):not(.mod-warning):not(.mod-destructive):not(.clickable-icon), .graph-controls .setting-item-control>button:not(.clickable-icon):not(.mod-destructive):not(.mod-warning),.graph-controls .graph-color-button-container>button):active {
+body:is(.theme-dark,.theme-light):not(#lg-n) :is(button.mod-cta:not(.mod-destructive):not(.mod-warning), .modal.mod-settings .setting-item-control>button:not(.mod-cta):not(.mod-warning):not(.mod-destructive):not(.clickable-icon), .modal.mod-settings .modal-button-container.lg-m-has-cta:not(svg)>button:not(.mod-cancel):not(.mod-warning):not(.mod-destructive):not(.clickable-icon), .graph-controls .setting-item-control>button:not(.clickable-icon):not(.mod-destructive):not(.mod-warning),.graph-controls .graph-color-button-container>button):active {
   translate: 0 0;
   background-image: none;
   box-shadow: inset 0 1px 2px rgb(0 0 0 / .25),0 1px 1px rgb(0 0 0 / .12);
@@ -6636,7 +6636,7 @@ body:is(.theme-dark,.theme-light):not(#lg-n) .modal.mod-community-modal .communi
   color: #fff;
 }
 
-body:is(.theme-dark,.theme-light):not(#lg-n) .modal.mod-community-modal .community-modal-button-container.lg-m-three:not(lg-z.lg-z.lg-z.lg-z):not(lg-z)>button:not(.mod-cta) {
+body:is(.theme-dark,.theme-light):not(#lg-n) .modal.mod-community-modal .community-modal-button-container.lg-m-three:not(svg.lg-z.lg-z.lg-z):not(svg)>button:not(.mod-cta) {
   color: #fff;
   border: 0;
   border-radius: 999px;
@@ -6644,23 +6644,23 @@ body:is(.theme-dark,.theme-light):not(#lg-n) .modal.mod-community-modal .communi
   box-shadow: inset 0 1px 0 rgb(255 255 255 / .55),inset 0 -2px 0 rgb(0 0 0 / .16),0 1px 1px rgb(0 0 0 / .18),0 4px 8px -2px rgb(0 0 0 / .28),0 10px 18px -8px rgb(0 0 0 / .32);
 }
 
-body:is(.theme-dark,.theme-light):not(#lg-n) .modal.mod-community-modal .community-modal-button-container.lg-m-three:not(lg-z.lg-z.lg-z.lg-z):not(lg-z)>button:nth-child(2) {
+body:is(.theme-dark,.theme-light):not(#lg-n) .modal.mod-community-modal .community-modal-button-container.lg-m-three:not(svg.lg-z.lg-z.lg-z):not(svg)>button:nth-child(2) {
   background-color: hsl(212 96% 57%);
 }
 
-body.theme-light:not(#lg-n) .modal.mod-community-modal .community-modal-button-container.lg-m-three:not(lg-z.lg-z.lg-z.lg-z):not(lg-z)>button:nth-child(2) {
+body.theme-light:not(#lg-n) .modal.mod-community-modal .community-modal-button-container.lg-m-three:not(svg.lg-z.lg-z.lg-z):not(svg)>button:nth-child(2) {
   background-color: hsl(213 92% 46%);
 }
 
-body:is(.theme-dark,.theme-light):not(#lg-n) .modal.mod-community-modal .community-modal-button-container.lg-m-three:not(lg-z.lg-z.lg-z.lg-z):not(lg-z)>button:nth-child(3) {
+body:is(.theme-dark,.theme-light):not(#lg-n) .modal.mod-community-modal .community-modal-button-container.lg-m-three:not(svg.lg-z.lg-z.lg-z):not(svg)>button:nth-child(3) {
   background-color: #a66bff;
 }
 
-body.theme-light:not(#lg-n) .modal.mod-community-modal .community-modal-button-container.lg-m-three:not(lg-z.lg-z.lg-z.lg-z):not(lg-z)>button:nth-child(3) {
+body.theme-light:not(#lg-n) .modal.mod-community-modal .community-modal-button-container.lg-m-three:not(svg.lg-z.lg-z.lg-z):not(svg)>button:nth-child(3) {
   background-color: #7c3aed;
 }
 
-body:is(.theme-dark,.theme-light):not(#lg-n) .modal.mod-community-modal .community-modal-button-container.lg-m-three:not(lg-z.lg-z.lg-z.lg-z):not(lg-z)>button:not(.mod-cta):active {
+body:is(.theme-dark,.theme-light):not(#lg-n) .modal.mod-community-modal .community-modal-button-container.lg-m-three:not(svg.lg-z.lg-z.lg-z):not(svg)>button:not(.mod-cta):active {
   translate: 0 0;
   background-image: none;
   box-shadow: inset 0 1px 2px rgb(0 0 0 / .25),0 1px 1px rgb(0 0 0 / .12);
@@ -6683,7 +6683,7 @@ body:is(:is(.is-phone,.is-tablet),:not(.is-mobile)):is(:is(.is-phone,.is-tablet)
   border-color: transparent;
 }
 
-body:is(.theme-dark,.theme-light):not(#lg-n) .modal .modal-button-container.lg-m-login:not(lg-z.lg-z)>button.mod-cta {
+body:is(.theme-dark,.theme-light):not(#lg-n) .modal .modal-button-container.lg-m-login:not(svg.lg-z)>button.mod-cta {
   background-color: var(--lg-win-max);
   color: #fff;
 }
@@ -6702,24 +6702,24 @@ body.is-phone:is(.theme-dark,.theme-light) .modal.mod-sync-history>.modal-conten
   z-index: 1;
 }
 
-body:is(.theme-dark,.theme-light):not(#lg-n) .modal.mod-settings .vertical-tab-content.lg-m-general:not(lg-z) .setting-group.lg-m-headed .setting-item-control>button:not(.mod-cta):not(.mod-warning):not(.mod-destructive) {
+body:is(.theme-dark,.theme-light):not(#lg-n) .modal.mod-settings .vertical-tab-content.lg-m-general:not(svg) .setting-group.lg-m-headed .setting-item-control>button:not(.mod-cta):not(.mod-warning):not(.mod-destructive) {
   background-color: hsl(212 96% 57%);
   color: #fff;
 }
 
-body.theme-light:not(#lg-n) .modal.mod-settings .vertical-tab-content.lg-m-general:not(lg-z) .setting-group.lg-m-headed .setting-item-control>button:not(.mod-cta):not(.mod-warning):not(.mod-destructive) {
+body.theme-light:not(#lg-n) .modal.mod-settings .vertical-tab-content.lg-m-general:not(svg) .setting-group.lg-m-headed .setting-item-control>button:not(.mod-cta):not(.mod-warning):not(.mod-destructive) {
   background-color: hsl(213 92% 46%);
 }
 
-body:is(.theme-dark,.theme-light):not(#lg-n) .modal.mod-settings .vertical-tab-content.lg-m-general:not(lg-z) .setting-group.lg-m-headed .setting-item-control>button:not(.mod-cta):not(.mod-warning):not(.mod-destructive):first-child:where(.lg-m-before-btn):not(lg-z) {
+body:is(.theme-dark,.theme-light):not(#lg-n) .modal.mod-settings .vertical-tab-content.lg-m-general:not(svg) .setting-group.lg-m-headed .setting-item-control>button:not(.mod-cta):not(.mod-warning):not(.mod-destructive):first-child:where(.lg-m-before-btn):not(svg) {
   background-color: var(--lg-win-max);
 }
 
-body:is(.theme-dark,.theme-light):not(#lg-n) .modal.mod-settings .vertical-tab-content.lg-m-general:not(lg-z) .setting-group.lg-m-headed .setting-item-control>button:not(.mod-cta):not(.mod-warning):not(.mod-destructive):only-child {
+body:is(.theme-dark,.theme-light):not(#lg-n) .modal.mod-settings .vertical-tab-content.lg-m-general:not(svg) .setting-group.lg-m-headed .setting-item-control>button:not(.mod-cta):not(.mod-warning):not(.mod-destructive):only-child {
   background-color: #a66bff;
 }
 
-body.theme-light:not(#lg-n) .modal.mod-settings .vertical-tab-content.lg-m-general:not(lg-z) .setting-group.lg-m-headed .setting-item-control>button:not(.mod-cta):not(.mod-warning):not(.mod-destructive):only-child {
+body.theme-light:not(#lg-n) .modal.mod-settings .vertical-tab-content.lg-m-general:not(svg) .setting-group.lg-m-headed .setting-item-control>button:not(.mod-cta):not(.mod-warning):not(.mod-destructive):only-child {
   background-color: #7c3aed;
 }
 
@@ -7275,7 +7275,7 @@ body.lg-less-motion:not(#lg-n) .slides-container .reveal .slide-background {
   transition-duration: 0s;
 }
 
-body.is-phone .prompt.lg-m-p-cmd:not(lg-z.lg-z.lg-z)>.prompt-input-container {
+body.is-phone .prompt.lg-m-p-cmd:not(svg.lg-z.lg-z)>.prompt-input-container {
   order: -1;
   margin: var(--size-4-3) auto var(--size-4-2);
 }
@@ -7284,17 +7284,17 @@ body.lg-sel-bar:is(.is-phone,.is-tablet) .prompt .prompt-results .suggestion-ite
   margin-inline-end: calc((var(--size-4-3) - 5px) * -1);
 }
 
-body.is-phone .prompt.lg-m-p-file:not(lg-z.lg-z.lg-z)>.prompt-input-container {
+body.is-phone .prompt.lg-m-p-file:not(svg.lg-z.lg-z)>.prompt-input-container {
   order: -1;
   margin: var(--size-4-3) auto var(--size-4-2);
 }
 
-body.is-phone .prompt.lg-m-p-folder:not(lg-z.lg-z.lg-z)>.prompt-input-container {
+body.is-phone .prompt.lg-m-p-folder:not(svg.lg-z.lg-z)>.prompt-input-container {
   order: -1;
   margin: var(--size-4-3) auto var(--size-4-2);
 }
 
-body.is-phone .prompt.lg-m-p-noph:not(lg-z.lg-z.lg-z.lg-z)>.prompt-input-container {
+body.is-phone .prompt.lg-m-p-noph:not(svg.lg-z.lg-z.lg-z)>.prompt-input-container {
   order: -1;
   margin: var(--size-4-3) auto var(--size-4-2);
 }
@@ -7311,58 +7311,58 @@ body.is-phone .prompt.lg-theme-switch>.prompt-input-container {
   margin: var(--size-4-3) auto var(--size-4-2);
 }
 
-body.is-phone .prompt.lg-m-p-vault:not(lg-z.lg-z.lg-z) {
+body.is-phone .prompt.lg-m-p-vault:not(svg.lg-z.lg-z) {
   top: auto;
   bottom: 0;
   height: auto;
   max-height: calc(100vh - var(--prompt-top));
 }
 
-body.is-phone .prompt.lg-m-p-vault:not(lg-z.lg-z.lg-z)>.prompt-input-container {
+body.is-phone .prompt.lg-m-p-vault:not(svg.lg-z.lg-z)>.prompt-input-container {
   order: -1;
   margin: var(--size-4-3) auto var(--size-4-2);
 }
 
-body.is-phone .prompt.lg-m-p-group:not(lg-z.lg-z.lg-z) {
+body.is-phone .prompt.lg-m-p-group:not(svg.lg-z.lg-z) {
   top: auto;
   bottom: 0;
   height: auto;
   max-height: calc(100vh - var(--prompt-top));
 }
 
-body.is-phone .prompt.lg-m-p-group:not(lg-z.lg-z.lg-z)>.prompt-input-container {
+body.is-phone .prompt.lg-m-p-group:not(svg.lg-z.lg-z)>.prompt-input-container {
   order: -1;
   margin: var(--size-4-3) auto var(--size-4-2);
 }
 
-body.is-phone .prompt.lg-m-p-tpl:not(lg-z.lg-z.lg-z) {
+body.is-phone .prompt.lg-m-p-tpl:not(svg.lg-z.lg-z) {
   top: auto;
   bottom: 0;
   height: auto;
   max-height: calc(100vh - var(--prompt-top));
 }
 
-body.is-phone .prompt.lg-m-p-tpl:not(lg-z.lg-z.lg-z)>.prompt-input-container {
+body.is-phone .prompt.lg-m-p-tpl:not(svg.lg-z.lg-z)>.prompt-input-container {
   order: -1;
   margin: var(--size-4-3) auto var(--size-4-2);
 }
 
-body.is-phone .prompt.lg-m-p-file:not(lg-z.lg-z.lg-z) {
+body.is-phone .prompt.lg-m-p-file:not(svg.lg-z.lg-z) {
   top: auto;
   bottom: 0;
   height: auto;
   max-height: calc(100vh - var(--prompt-top));
 }
 
-body .setting-group.lg-m-fonts:not(lg-z.lg-z)>.setting-items {
+body .setting-group.lg-m-fonts:not(svg.lg-z)>.setting-items {
   border-radius: var(--setting-items-radius);
 }
 
-body.is-phone .setting-item.lg-m-lang:not(lg-z.lg-z):not(lg-z) {
+body.is-phone .setting-item.lg-m-lang:not(svg.lg-z):not(svg) {
   padding-top: calc(var(--size-4-5, 20px) - 4.4px);
 }
 
-body.is-phone .setting-item.lg-m-lang:not(lg-z.lg-z):not(lg-z)>.setting-item-info {
+body.is-phone .setting-item.lg-m-lang:not(svg.lg-z):not(svg)>.setting-item-info {
   display: flex;
   flex-direction: row;
   align-items: baseline;
@@ -7373,7 +7373,7 @@ body.is-phone .setting-item.lg-m-lang:not(lg-z.lg-z):not(lg-z)>.setting-item-inf
   box-sizing: border-box;
 }
 
-body.is-phone .setting-item.lg-m-lang:not(lg-z.lg-z):not(lg-z)>.setting-item-info>.setting-item-description {
+body.is-phone .setting-item.lg-m-lang:not(svg.lg-z):not(svg)>.setting-item-info>.setting-item-description {
   margin: 0;
   padding: 0;
   text-align: right;
@@ -7933,7 +7933,7 @@ body.lg-v2.is-popout-modal .modal.mod-sidebar-layout .vertical-tab-content-conta
   z-index: 1;
 }
 
-html.lg-m-pop-clear:not(lg-z.lg-z):not(#lg-n),
+html.lg-m-pop-clear:not(svg.lg-z):not(#lg-n),
 body.is-popout-modal.lg-pop-clear:not(#lg-n) {
   background: transparent;
   background-image: none;
