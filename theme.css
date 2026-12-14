@@ -1,4 +1,4 @@
-/*! Lucent Glass 0.4.1, a theme for Obsidian by 4 Humans (https://4humans.io). Apache License 2.0, see LICENSE and NOTICE.
+/*! Lucent Glass 0.4.2, a theme for Obsidian by 4 Humans (https://4humans.io). Apache License 2.0, see LICENSE and NOTICE.
 All icons in this file are drawn by 4 Humans. */
 
 @property --lg-ga {
@@ -4128,8 +4128,8 @@ body:is(.is-phone,.is-tablet) .graph-controls .graph-control-section+.graph-cont
 }
 
 body.is-mobile .graph-controls .search-input-container::before {
-  -webkit-mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'><circle cx='10.75' cy='10.75' r='7.75'/><path d='M16.25 16.25l4.5 4.5'/></svg>");
-  mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'><circle cx='10.75' cy='10.75' r='7.75'/><path d='M16.25 16.25l4.5 4.5'/></svg>");
+  -webkit-mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'><circle cx='10.875' cy='10.875' r='7.75'/><path d='M16.375 16.375l4.5 4.5'/></svg>");
+  mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'><circle cx='10.875' cy='10.875' r='7.75'/><path d='M16.375 16.375l4.5 4.5'/></svg>");
 }
 
 body.is-mobile .prompt .prompt-input-container .prompt-input {
@@ -7123,7 +7123,7 @@ body:is(.theme-dark,.theme-light) .slides-container .reveal .controls.controls .
   background-color: currentColor;
   -webkit-mask: var(--lg-chev) center/contain no-repeat;
   mask: var(--lg-chev) center/contain no-repeat;
-  --lg-chev: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9.25 17.75 15 12 9.25 6.25'/%3E%3C/svg%3E");
+  --lg-chev: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9.125 17.75 14.875 12 9.125 6.25'/%3E%3C/svg%3E");
 }
 
 body:is(.theme-dark,.theme-light) .slides-container .reveal .controls.controls .controls-arrow::before,
@@ -7207,6 +7207,21 @@ body:is(.theme-dark,.theme-light) .slides-container .reveal .controls.controls .
 
 body:not(.is-mobile):is(.theme-dark,.theme-light) .slides-container .reveal .controls.controls .navigate-up {
   left: calc(50% - 34px);
+}
+
+body:is(.theme-dark,.theme-light) .slides-container .reveal .controls.controls button {
+  --lg-sl-b: 44px;
+}
+
+body:not(.is-mobile):is(.theme-dark,.theme-light) .slides-container .reveal .controls.controls button {
+  --lg-sl-b: 28px;
+}
+
+body:is(.theme-dark,.theme-light) .slides-container .reveal .controls.controls button .controls-arrow.controls-arrow {
+  position: absolute;
+  left: 0;
+  top: 0;
+  translate: calc((var(--lg-sl-b) - var(--icon-size)) / 2) calc((var(--lg-sl-b) - var(--icon-size)) / 2);
 }
 
 body:is(.theme-dark,.theme-light) .slides-container .reveal .controls.controls button:not(:first-child)::before {

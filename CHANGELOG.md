@@ -2,6 +2,11 @@
 
 What changed in each version of Lucent Glass, newest first. The same notes are on the [Releases](https://github.com/4-Humans/lucent-glass/releases) page.
 
+## 0.4.2 (2026-12-14)
+
+- **Slide arrows in the middle.** The arrows on the round slide buttons now sit exactly in the centre of the circle.
+- **Search icon.** The magnifier in the graph search on phones is drawn centred too.
+
 ## 0.4.1 (2026-12-14)
 
 - **Own icons.** The five icons the theme draws itself (the note sheet on the canvas shelf, the graph search on phones, the clear button in quick switcher, the dropdown arrows on phones and the slide arrows) are now drawn by 4 Humans. They look the same as before.
