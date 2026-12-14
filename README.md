@@ -5,17 +5,7 @@
 
 A glass theme for Obsidian, made first of all for the desktop. Panels of frosted glass over a soft, lit background, a clear selection indicator, and calm, quick motion. It also works on phone and tablet.
 
-![Lucent Glass, Glass dark](screenshots/glass-dark.png)
-
 ## Looks
-
-| Glass · dark | Glass · light |
-| --- | --- |
-| ![Glass dark](screenshots/glass-dark.png) | ![Glass light](screenshots/glass-light.png) |
-| **Glass · white** | **Monolith · dark** |
-| ![Glass white](screenshots/glass-white.png) | ![Monolith dark](screenshots/monolith-dark.png) |
-| **Monolith · light** | |
-| ![Monolith light](screenshots/monolith-light.png) | |
 
 - **Glass.** Every panel is its own sheet of glass over the background.
 - **Monolith.** One milky sheet holds the whole window, with fewer edges.

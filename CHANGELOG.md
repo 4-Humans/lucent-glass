@@ -2,6 +2,12 @@
 
 What changed in each version of Lucent Glass, newest first. The same notes are on the [Releases](https://github.com/4-Humans/lucent-glass/releases) page.
 
+## 0.9.0 (2026-12-15)
+
+Release candidate for 1.0. The stylesheet is the same as 0.4.4.
+
+- **Screenshots in the directory.** The looks are now shown in the theme's directory page; the README keeps the text only.
+
 ## 0.4.4 (2026-12-14)
 
 - **A known tag in the weight helpers.** The helper that keeps a rule's weight now names a real element (`svg`) instead of an unknown one, so the directory's CSS check no longer warns. It looks the same as before.
