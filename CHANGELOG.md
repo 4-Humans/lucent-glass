@@ -2,6 +2,15 @@
 
 What changed in each version of Lucent Glass, newest first. The same notes are on the [Releases](https://github.com/4-Humans/lucent-glass/releases) page.
 
+## 0.4.3 (2026-12-14)
+
+The stylesheet now follows every CSS check of Obsidian's theme directory except the file size. It looks the same as before.
+
+- **No `:has`.** The 95 places that looked up a parent now read a mark put by Lucent Glass Studio 0.4.2. Without the plugin these places keep the theme's plain look.
+- **No `!important`.** The eight rules that had to force a value now live in Lucent Glass Studio. The search flash uses Obsidian's own colour variable.
+- **No `clip-path`.** The edges of the Monolith sheet and the rounded drawers on phones are cut with a mask, in the same shape. The active tab no longer needs a cut at all.
+- **Grid gaps** use the `gap` shorthand, and a repeated `position-visibility` is gone.
+
 ## 0.4.2 (2026-12-14)
 
 - **Slide arrows in the middle.** The arrows on the round slide buttons now sit exactly in the centre of the circle.
