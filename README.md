@@ -30,7 +30,7 @@ Requires Obsidian 1.15 or newer.
 ## Good to know
 
 - **Fonts.** The theme uses Inter, which comes with Obsidian, and your system font on macOS and iOS. It loads nothing from the network.
-- **Accent fills.** The theme darkens fills in the accent colour (buttons, tags, selected rows) so white text stays readable at a contrast of at least 4.5:1. The hue stays the same, but a bright accent such as light blue shows as a deeper blue. Light accents such as yellow keep their colour and get black text.
+- **Accent fills.** The theme darkens fills in the accent colour (buttons, tags, selected rows) so white text stays readable at a contrast of at least 4.5:1. The hue stays the same, but a bright accent such as light blue shows as a deeper blue. Light accents such as yellow keep their colour and get black text. To keep your exact accent colour, turn off Readable text on accent in Lucent Glass Studio (Text and colour).
 - **CSS snippets.** The theme has no `!important`. Many of its rules are very specific, so a snippet may need a more specific selector to win.
 
 ## Changes

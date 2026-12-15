@@ -2,6 +2,12 @@
 
 What changed in each version of Lucent Glass, newest first. The same notes are on the [Releases](https://github.com/4-Humans/lucent-glass/releases) page.
 
+## 0.9.3 (2026-12-16)
+
+- **Your exact accent colour.** Lucent Glass Studio 0.9.3 can now turn off the darker accent fills (Text and colour → Readable text on accent): fills then keep your exact accent colour, with white or black text by its lightness.
+- **GistWise search button on phones.** The floating search button of GistWise 1.6.0 is filled with the accent colour again, and the hold ring glows at a distance, where a thumb does not cover it.
+- **Muted text in windows.** Descriptions in settings and other windows have more contrast on dark custom glass.
+
 ## 0.9.2 (2026-12-16)
 
 - **Readable text on accent fills.** Buttons, tags, selected rows and other fills in the accent colour now get a darker fill under white text, so the text reaches a contrast of at least 4.5:1 with any accent colour (with the default edges of selected rows). Light accents keep their fill and black text. The same goes for the theme's own blue, green, purple and red buttons and for the red Delete row in menus. Red buttons always have white text now, whatever the accent.
