@@ -3,6 +3,8 @@
 > [!IMPORTANT]
 > **For the full theme, install the companion plugin Lucent Glass Studio** ([Obsidian community plugins](https://community.obsidian.md/plugins/lucent-glass-studio) · [GitHub](https://github.com/4-Humans/lucent-glass-studio)). The plugin switches the looks (Glass and Monolith, dark, light and white) and holds all the theme's settings. Without it the theme works in its basic Glass look, dark or light with Obsidian's mode, with the recommended settings. Since version 0.4.3 the theme needs Lucent Glass Studio 0.4.2 or newer for its finer details (tabs, list windows, settings rows): the plugin marks those places for the theme.
 
+![Lucent Glass on desktop, phone and tablet](images/showcase.png)
+
 A glass theme for Obsidian, made first of all for the desktop. Panels of frosted glass over a soft, lit background, a clear selection indicator, and calm, quick motion. It also works on phone and tablet.
 
 ## Looks
