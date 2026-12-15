@@ -3,6 +3,8 @@
 > [!IMPORTANT]
 > **For the full theme, install the companion plugin Lucent Glass Studio** ([Obsidian community plugins](https://community.obsidian.md/plugins/lucent-glass-studio) · [GitHub](https://github.com/4-Humans/lucent-glass-studio)). The plugin switches the looks (Glass and Monolith, dark, light and white) and holds all the theme's settings. Without it the theme works in its basic Glass look, dark or light with Obsidian's mode, with the recommended settings. Since version 0.4.3 the theme needs Lucent Glass Studio 0.4.2 or newer for its finer details (tabs, list windows, settings rows): the plugin marks those places for the theme.
 
+![Lucent Glass on desktop, phone and tablet](images/showcase.png)
+
 A glass theme for Obsidian, made first of all for the desktop. Panels of frosted glass over a soft, lit background, a clear selection indicator, and calm, quick motion. It also works on phone and tablet.
 
 ## Looks
@@ -25,14 +27,13 @@ The theme works on its own too: without the plugin it shows the Glass look, dark
 2. Find **Lucent Glass**, install it and press **Use**.
 3. Optional: install **Lucent Glass Studio** from **Settings → Community plugins** to fine-tune the theme.
 
-Until the theme appears in the community catalog, install it by hand: download `theme.css` and `manifest.json` from the [latest release](https://github.com/4-Humans/lucent-glass/releases/latest) into `.obsidian/themes/Lucent Glass/` in your vault, then choose **Lucent Glass** in **Settings → Appearance → Themes**.
-
 Requires Obsidian 1.15 or newer.
 
 ## Good to know
 
 - **Fonts.** The theme uses Inter, which comes with Obsidian, and your system font on macOS and iOS. It loads nothing from the network.
-- **CSS snippets.** The theme uses `!important` in only nine declarations.
+- **Accent fills.** The theme darkens fills in the accent colour (buttons, tags, selected rows) so white text stays readable at a contrast of at least 4.5:1. The hue stays the same, but a bright accent such as light blue shows as a deeper blue. Light accents such as yellow keep their colour and get black text.
+- **CSS snippets.** The theme has no `!important`. Many of its rules are very specific, so a snippet may need a more specific selector to win.
 
 ## Changes
 

@@ -2,6 +2,21 @@
 
 What changed in each version of Lucent Glass, newest first. The same notes are on the [Releases](https://github.com/4-Humans/lucent-glass/releases) page.
 
+## 0.9.2 (2026-12-16)
+
+- **Readable text on accent fills.** Buttons, tags, selected rows and other fills in the accent colour now get a darker fill under white text, so the text reaches a contrast of at least 4.5:1 with any accent colour (with the default edges of selected rows). Light accents keep their fill and black text. The same goes for the theme's own blue, green, purple and red buttons and for the red Delete row in menus. Red buttons always have white text now, whatever the accent.
+- **Lines in Reading view.** Horizontal rules (`---`) are shown in Reading view again.
+- **Long names in the file tree.** The enlarged name of the active file now ends with an ellipsis instead of running past the panel edge.
+- **Canvas shelf without the plugin.** The first icon of the card shelf is visible again when Lucent Glass Studio is not installed.
+- **Dropdown lists let clicks through when closed.** A closing list now fades out instead of staying fully visible for a quarter of a second, and clicks go to what is under it right away. The plugin's Less motion setting now applies to these lists too.
+- **Focus in dialog form fields.** Form fields in dialogs (Sync and Publish sign-in, plugin forms) now show a focus ring.
+- **Older iPhones and iPads.** Bases tables no longer keep a faded left edge, and the PDF page field keeps its size, on WebKit without the newer CSS features.
+- **Muted and faint text.** Muted text is no longer paler than the surface under it allows: on glass over a dark background it gets lighter, on light glass darker. Placeholders, line numbers, counters and other faint text now use the muted colour.
+- **Tags in properties.** Letters with tails and accents (g, y, p, Й, Ё, É) are no longer cut off at the bottom or top of tag pills, and the tag name sits in the middle of the pill, with the same space on both sides.
+- **Unresolved links.** Links to notes that do not exist yet are no longer faded to 70 %, which dropped them below 4.5:1 on glass; a dashed underline now tells them apart.
+- **Links and error text in menus and pop-ups.** In menus, dialogs and page previews, links and red error text follow the surface of that window, so they stay readable on dark paper in the light theme and on light paper in the dark theme.
+- **Links.** Links in notes and side panels follow the surface under them: a tint of the accent close to the text colour, lighter on dark glass and darker on light glass. Wherever body text has comfortable contrast, links keep at least 4.5:1.
+
 ## 0.9.0 (2026-12-15)
 
 Release candidate for 1.0. The stylesheet is the same as 0.4.4.
