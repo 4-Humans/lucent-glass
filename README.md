@@ -1,7 +1,7 @@
 # Lucent Glass
 
 > [!IMPORTANT]
-> **For the full theme, install the companion plugin Lucent Glass Studio** ([Obsidian community plugins](https://community.obsidian.md/plugins/lucent-glass-studio) · [GitHub](https://github.com/4-Humans/lucent-glass-studio)). The plugin switches the looks (Glass and Monolith, dark, light and white) and holds all the theme's settings. Without it the theme works in its basic Glass look, dark or light with Obsidian's mode, with the recommended settings. Since version 0.4.3 the theme needs Lucent Glass Studio 0.4.2 or newer for its finer details (tabs, list windows, settings rows): the plugin marks those places for the theme.
+> **For the full theme, install the companion plugin [Lucent Glass Studio](https://community.obsidian.md/plugins/lucent-glass-studio).** The plugin switches the looks (Glass and Monolith, dark, light and white) and holds all the theme's settings. Without it the theme works in its basic Glass look, dark or light with Obsidian's mode, with the recommended settings. The plugin also marks the finer details for the theme: tabs, list windows, settings rows.
 
 A glass theme for Obsidian, made first of all for the desktop. Panels of frosted glass over a soft, lit background, a clear selection indicator, and calm, quick motion. It also works on phone and tablet.
 
@@ -15,7 +15,7 @@ A glass theme for Obsidian, made first of all for the desktop. Panels of frosted
 
 ## Fine-tuning with Lucent Glass Studio
 
-The companion plugin [Lucent Glass Studio](https://github.com/4-Humans/lucent-glass-studio) gives the theme its settings: five looks and twelve presets, the density and colour of the glass, the background (including a picture from your vault), how the selected item is marked, the accent colour, dividers, toggles, window buttons and motion, with a switch for less motion. Each setting has a recommended default that you can restore with one click.
+The companion plugin [Lucent Glass Studio](https://community.obsidian.md/plugins/lucent-glass-studio) gives the theme its settings: five looks and twelve presets, the density and colour of the glass, the background (including a picture from your vault), how the selected item is marked, the accent colour, dividers, toggles, window buttons and motion, with a switch for less motion. Each setting has a recommended default that you can restore with one click.
 
 The theme works on its own too: without the plugin it shows the Glass look, dark or light with Obsidian's mode.
 

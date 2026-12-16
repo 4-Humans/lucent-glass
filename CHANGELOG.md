@@ -2,6 +2,10 @@
 
 What changed in each version of Lucent Glass, newest first. The same notes are on the [Releases](https://github.com/4-Humans/lucent-glass/releases) page.
 
+## 1.0.2 (2026-12-16)
+
+- **README.** The link to [Lucent Glass Studio](https://community.obsidian.md/plugins/lucent-glass-studio) opens its page in the Obsidian community catalog, and the old note about plugin versions is gone. Nothing else changed.
+
 ## 1.0.1 (2026-12-16)
 
 - **Family links.** In the README, [Lucent Glass Studio](https://community.obsidian.md/plugins/lucent-glass-studio), [GistWise](https://community.obsidian.md/plugins/gistwise) and [Graph Color Legend](https://community.obsidian.md/plugins/graph-color-legend) now open their pages in the Obsidian community catalog. Nothing else changed.
