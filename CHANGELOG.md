@@ -4,7 +4,7 @@ What changed in each version of Lucent Glass, newest first. The same notes are o
 
 ## 1.0.0 (2026-12-16)
 
-The first stable version. The theme is the same as in 0.9.4. The README now says how Lucent Glass works together with [Lucent Glass Studio](https://github.com/4-Humans/lucent-glass-studio), [GistWise](https://github.com/4-Humans/gistwise) and [Graph Color Legend](https://github.com/4-Humans/graph-color-legend).
+The first stable version. The theme is the same as in 0.9.4. The README now says how Lucent Glass works together with [Lucent Glass Studio](https://community.obsidian.md/plugins/lucent-glass-studio), [GistWise](https://community.obsidian.md/plugins/gistwise) and [Graph Color Legend](https://community.obsidian.md/plugins/graph-color-legend).
 
 ## 0.9.4 (2026-12-16)
 
