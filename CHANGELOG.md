@@ -2,6 +2,10 @@
 
 What changed in each version of Lucent Glass, newest first. The same notes are on the [Releases](https://github.com/4-Humans/lucent-glass/releases) page.
 
+## 1.0.3 (2026-12-16)
+
+- **README.** [Lucent Glass Studio](https://community.obsidian.md/plugins/lucent-glass-studio) is a link wherever the README names it. Nothing else changed.
+
 ## 1.0.2 (2026-12-16)
 
 - **README.** The link to [Lucent Glass Studio](https://community.obsidian.md/plugins/lucent-glass-studio) opens its page in the Obsidian community catalog, and the old note about plugin versions is gone. Nothing else changed.
