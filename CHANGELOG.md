@@ -2,6 +2,10 @@
 
 What changed in each version of Lucent Glass, newest first. The same notes are on the [Releases](https://github.com/4-Humans/lucent-glass/releases) page.
 
+## 1.0.0 (2026-12-16)
+
+The first stable version. The theme is the same as in 0.9.4. The README now says how Lucent Glass works together with Lucent Glass Studio, GistWise and Graph Color Legend.
+
 ## 0.9.4 (2026-12-16)
 
 - **GistWise search button on phones.** The magnifier stays under your note, so a tap goes to the text. Hold it, and it comes up over the note.
