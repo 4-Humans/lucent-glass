@@ -1,4 +1,4 @@
-/*! Lucent Glass 0.9.3, a theme for Obsidian by 4 Humans (https://4humans.io). Apache License 2.0, see LICENSE and NOTICE.
+/*! Lucent Glass 0.9.4, a theme for Obsidian by 4 Humans (https://4humans.io). Apache License 2.0, see LICENSE and NOTICE.
 All icons in this file are drawn by 4 Humans. */
 
 @property --lg-ga {
@@ -435,11 +435,11 @@ body:not(.lg-sel-bar) {
     box-shadow: inset 0 1px 0 color-mix(in srgb,#fff calc(var(--lg-tile-rim) * var(--_k)),transparent),inset 0 -1px 0 color-mix(in srgb,#fff calc(var(--lg-tile-rim) * .35 * var(--_k)),transparent), inset 0 0 0 1px color-mix(in srgb,#fff calc(var(--lg-tile-rim) * .35 * var(--_k)),transparent),0 0 var(--lg-tile-glow-r) color-mix(in srgb,var(--lg-glow-c,#fff) calc(var(--lg-tile-glow) * var(--_k)),transparent), 0 0 calc(var(--lg-tile-glow-r) * 2) color-mix(in srgb,var(--lg-glow-c,#fff) calc(var(--lg-tile-glow) * .45 * var(--_k)),transparent), 0 6px 14px -6px color-mix(in srgb,#000 calc((40% * var(--lg-d) + 34% * var(--lg-l)) * var(--_k)),transparent),0 0 0 1px color-mix(in srgb,#000 calc(9% * var(--lg-l) * var(--_k)),transparent);
     transition: top var(--lg-slide-t) var(--lg-slide-ease),left var(--lg-slide-t) var(--lg-slide-ease),width var(--lg-slide-t) var(--lg-slide-ease),height var(--lg-slide-t) var(--lg-slide-ease);
   }
-  body:is(.lg-slide,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar) .nav-file-title.is-active {
+  body:is(.lg-slide,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar) .nav-file-title.is-active:where(body:not(.lg-nohl-tree) *) {
     animation-delay: calc(var(--lg-slide-t) - .07s);
   }
-  body:is(.lg-slide,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).lg-hl-run:not(.lg-sel-bar) .nav-file-title.is-active::before,
-  body:is(.lg-slide,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).lg-hl-run:not(.lg-sel-bar) .nav-file-title.is-active::after {
+  body:not(.lg-less-motion):is(.lg-slide,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).lg-hl-run:not(.lg-sel-bar) .nav-file-title.is-active:where(body:not(.lg-nohl-tree) *)::before,
+  body:not(.lg-less-motion):is(.lg-slide,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).lg-hl-run:not(.lg-sel-bar) .nav-file-title.is-active:where(body:not(.lg-nohl-tree) *)::after {
     animation: lg-hl-in .25s calc(var(--lg-slide-t) - .07s) backwards;
   }
   body:is(.lg-slide,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar) .vertical-tab-nav-item.is-active {
@@ -515,16 +515,16 @@ body {
   }
 }
 
-body.lg-hl-run :is(.nav-file-title.is-active,.lg-hl-here) {
+body.lg-hl-run :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *),.lg-hl-here) {
   animation: lg-ga var(--lg-hl-t) linear infinite;
 }
 
-body.lg-hl-run:not(.is-focused) :is(.nav-file-title.is-active,.lg-hl-here) {
+body.lg-hl-run:not(.is-focused) :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *),.lg-hl-here) {
   animation-play-state: paused;
 }
 
-body:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar) :is(.nav-file-title.is-active,.lg-hl-here)::before,
-body:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar) :is(.nav-file-title.is-active,.lg-hl-here)::after {
+body:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar) :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *),.lg-hl-here)::before,
+body:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar) :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *),.lg-hl-here)::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -540,40 +540,40 @@ body:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-
   z-index: 1;
 }
 
-body:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar) :is(.nav-file-title.is-active,.lg-hl-here)::before {
+body:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar) :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *),.lg-hl-here)::before {
   inset: calc(var(--lg-hl-r) * -1);
   padding: calc(var(--lg-hl-w) + var(--lg-hl-r));
   filter: blur(var(--lg-hl-r));
   opacity: calc(var(--lg-hl-a) * var(--lg-hl-soft));
 }
 
-body.theme-light:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar) :is(.nav-file-title.is-active,.lg-hl-here)::before,
-body.theme-light:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar) :is(.nav-file-title.is-active,.lg-hl-here)::after {
+body.theme-light:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar) :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *),.lg-hl-here)::before,
+body.theme-light:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar) :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *),.lg-hl-here)::after {
   mix-blend-mode: normal;
   filter: saturate(1.25) brightness(.92);
 }
 
-body.theme-light:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar) :is(.nav-file-title.is-active,.lg-hl-here)::before {
+body.theme-light:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar) :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *),.lg-hl-here)::before {
   filter: blur(var(--lg-hl-r)) saturate(1.25);
 }
 
-body.lg-less-motion.lg-hl-run :is(.nav-file-title.is-active,.lg-hl-here) {
+body.lg-less-motion.lg-hl-run :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *),.lg-hl-here) {
   animation: none;
 }
 
-body:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(.nav-file-title.is-active,.lg-hl-here) {
+body:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *),.lg-hl-here) {
   animation: lg-flash var(--lg-flash-t) cubic-bezier(.3,0,.5,1) 1 both;
 }
 
-body:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar) :is(.nav-file-title.is-active,.lg-hl-here)::after {
+body:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar) :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *),.lg-hl-here)::after {
   opacity: calc(var(--lg-hl-a) * var(--lg-fo));
 }
 
-body:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar) :is(.nav-file-title.is-active,.lg-hl-here)::before {
+body:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar) :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *),.lg-hl-here)::before {
   opacity: calc(var(--lg-hl-a) * var(--lg-hl-soft) * var(--lg-fo));
 }
 
-body.lg-less-motion:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(.nav-file-title.is-active,.lg-hl-here) {
+body.lg-less-motion:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *),.lg-hl-here) {
   animation: none;
 }
 
@@ -2083,19 +2083,19 @@ body.lg-ft-i {
   --font-text-theme: "Inter";
 }
 
-body.lg-hl-glow:not(.lg-sel-bar) :is(.nav-file-title.is-active,.lg-hl-here)::before,
-body.lg-hl-glow:not(.lg-sel-bar) :is(.nav-file-title.is-active,.lg-hl-here)::after {
+body.lg-hl-glow:not(.lg-sel-bar) :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *),.lg-hl-here)::before,
+body.lg-hl-glow:not(.lg-sel-bar) :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *),.lg-hl-here)::after {
   background: linear-gradient(90deg,var(--lg-hl-c1),var(--lg-hl-c2),var(--lg-hl-c3),var(--lg-hl-c4),var(--lg-hl-c5));
 }
 
 @supports (anchor-name:--lg-a) {
-  body:is(.lg-slide,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).lg-hl-glow:not(.lg-sel-bar) :is(.nav-file-title.is-active,.lg-hl-here)::before,
-  body:is(.lg-slide,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).lg-hl-glow:not(.lg-sel-bar) :is(.nav-file-title.is-active,.lg-hl-here)::after {
+  body:not(.lg-less-motion):is(.lg-slide,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).lg-hl-glow:not(.lg-sel-bar) :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *),.lg-hl-here)::before,
+  body:not(.lg-less-motion):is(.lg-slide,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).lg-hl-glow:not(.lg-sel-bar) :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *),.lg-hl-here)::after {
     animation: lg-hl-in .25s calc(var(--lg-slide-t) - .07s) backwards;
   }
 }
 
-body.lg-hl-run.lg-hl-always :is(.nav-file-title.is-active,.lg-hl-here) {
+body.lg-hl-run.lg-hl-always :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *),.lg-hl-here) {
   animation-play-state: running;
 }
 
@@ -2121,8 +2121,8 @@ body.lg-hl-c2:is(.theme-dark,.theme-light) {
   --lg-hl-c5: var(--lg-hl-2);
 }
 
-body.lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(.nav-file-title.is-active .nav-file-title-content,.lg-hl-here>.lg-hl-line)::before,
-body.lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(.nav-file-title.is-active .nav-file-title-content,.lg-hl-here>.lg-hl-line)::after {
+body.lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *) .nav-file-title-content,.lg-hl-here>.lg-hl-line)::before,
+body.lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *) .nav-file-title-content,.lg-hl-here>.lg-hl-line)::after {
   content: "";
   position: absolute;
   z-index: 1;
@@ -2140,27 +2140,27 @@ body.lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(.nav
   mix-blend-mode: screen;
 }
 
-body.lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(.nav-file-title.is-active .nav-file-title-content,.lg-hl-here>.lg-hl-line)::before {
+body.lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *) .nav-file-title-content,.lg-hl-here>.lg-hl-line)::before {
   top: calc((var(--lg-hl-w) + var(--lg-hl-r) * 3) / -2);
 }
 
-body.lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(.nav-file-title.is-active .nav-file-title-content,.lg-hl-here>.lg-hl-line)::after {
+body.lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *) .nav-file-title-content,.lg-hl-here>.lg-hl-line)::after {
   bottom: calc((var(--lg-hl-w) + var(--lg-hl-r) * 3) / -2);
   --_g: calc(1 - var(--lg-gx));
 }
 
-body.lg-sel-bar.lg-hl-run :is(.nav-file-title.is-active,.lg-hl-here) {
+body.lg-sel-bar.lg-hl-run :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *),.lg-hl-here) {
   animation: none;
 }
 
-body.lg-sel-bar.theme-light:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(.nav-file-title.is-active .nav-file-title-content,.lg-hl-here>.lg-hl-line)::before,
-body.lg-sel-bar.theme-light:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(.nav-file-title.is-active .nav-file-title-content,.lg-hl-here>.lg-hl-line)::after {
+body.lg-sel-bar.theme-light:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *) .nav-file-title-content,.lg-hl-here>.lg-hl-line)::before,
+body.lg-sel-bar.theme-light:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(.nav-file-title.is-active:where(body:not(.lg-nohl-tree) *) .nav-file-title-content,.lg-hl-here>.lg-hl-line)::after {
   mix-blend-mode: normal;
   filter: saturate(1.25);
 }
 
 @supports (anchor-name:--lg-a) {
-  body:is(.lg-slide,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) .nav-file-title.is-active {
+  body:is(.lg-slide,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) .nav-file-title.is-active:where(body:not(.lg-nohl-tree) *) {
     animation-delay: calc(var(--lg-slide-t) - .07s);
   }
 }
@@ -3399,16 +3399,16 @@ body.is-popout-modal .vertical-tab-nav-item.is-active .vertical-tab-nav-item-tit
   flex: 1;
 }
 
-body.lg-hl-run.is-popout-modal .vertical-tab-nav-item.is-active {
+body.lg-hl-run.is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *) {
   animation: lg-ga var(--lg-hl-t) linear infinite;
 }
 
-body.lg-hl-run:not(.is-focused).is-popout-modal .vertical-tab-nav-item.is-active {
+body.lg-hl-run:not(.is-focused).is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *) {
   animation-play-state: paused;
 }
 
-body:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar).is-popout-modal .vertical-tab-nav-item.is-active::before,
-body:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar).is-popout-modal .vertical-tab-nav-item.is-active::after {
+body:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar).is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *)::before,
+body:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar).is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *)::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -3424,54 +3424,54 @@ body:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-
   z-index: 1;
 }
 
-body:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar).is-popout-modal .vertical-tab-nav-item.is-active::before {
+body:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar).is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *)::before {
   inset: calc(var(--lg-hl-r) * -1);
   padding: calc(var(--lg-hl-w) + var(--lg-hl-r));
   filter: blur(var(--lg-hl-r));
   opacity: calc(var(--lg-hl-a) * var(--lg-hl-soft));
 }
 
-body.theme-light:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar).is-popout-modal .vertical-tab-nav-item.is-active::before,
-body.theme-light:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar).is-popout-modal .vertical-tab-nav-item.is-active::after {
+body.theme-light:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar).is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *)::before,
+body.theme-light:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar).is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *)::after {
   mix-blend-mode: normal;
   filter: saturate(1.25) brightness(.92);
 }
 
-body.theme-light:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar).is-popout-modal .vertical-tab-nav-item.is-active::before {
+body.theme-light:is(.lg-hl-run,:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)),.lg-hl-glow):not(.lg-sel-bar).is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *)::before {
   filter: blur(var(--lg-hl-r)) saturate(1.25);
 }
 
-body.lg-less-motion.lg-hl-run.is-popout-modal .vertical-tab-nav-item.is-active {
+body.lg-less-motion.lg-hl-run.is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *) {
   animation: none;
 }
 
-body:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).is-popout-modal .vertical-tab-nav-item.is-active {
+body:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *) {
   animation: lg-flash var(--lg-flash-t) cubic-bezier(.3,0,.5,1) 1 both;
 }
 
-body:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar).is-popout-modal .vertical-tab-nav-item.is-active::after {
+body:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar).is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *)::after {
   opacity: calc(var(--lg-hl-a) * var(--lg-fo));
 }
 
-body:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar).is-popout-modal .vertical-tab-nav-item.is-active::before {
+body:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar).is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *)::before {
   opacity: calc(var(--lg-hl-a) * var(--lg-hl-soft) * var(--lg-fo));
 }
 
-body.lg-less-motion:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).is-popout-modal .vertical-tab-nav-item.is-active {
+body.lg-less-motion:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *) {
   animation: none;
 }
 
-body.lg-hl-glow:not(.lg-sel-bar).is-popout-modal .vertical-tab-nav-item.is-active::before,
-body.lg-hl-glow:not(.lg-sel-bar).is-popout-modal .vertical-tab-nav-item.is-active::after {
+body.lg-hl-glow:not(.lg-sel-bar).is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *)::before,
+body.lg-hl-glow:not(.lg-sel-bar).is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *)::after {
   background: linear-gradient(90deg,var(--lg-hl-c1),var(--lg-hl-c2),var(--lg-hl-c3),var(--lg-hl-c4),var(--lg-hl-c5));
 }
 
-body.lg-hl-run.lg-hl-always.is-popout-modal .vertical-tab-nav-item.is-active {
+body.lg-hl-run.lg-hl-always.is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *) {
   animation-play-state: running;
 }
 
-body.lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).is-popout-modal .vertical-tab-nav-item.is-active .vertical-tab-nav-item-title::before,
-body.lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).is-popout-modal .vertical-tab-nav-item.is-active .vertical-tab-nav-item-title::after {
+body.lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *) .vertical-tab-nav-item-title::before,
+body.lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *) .vertical-tab-nav-item-title::after {
   content: "";
   position: absolute;
   z-index: 1;
@@ -3489,21 +3489,21 @@ body.lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).is-popou
   mix-blend-mode: screen;
 }
 
-body.lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).is-popout-modal .vertical-tab-nav-item.is-active .vertical-tab-nav-item-title::before {
+body.lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *) .vertical-tab-nav-item-title::before {
   top: calc((var(--lg-hl-w) + var(--lg-hl-r) * 3) / -2);
 }
 
-body.lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).is-popout-modal .vertical-tab-nav-item.is-active .vertical-tab-nav-item-title::after {
+body.lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *) .vertical-tab-nav-item-title::after {
   bottom: calc((var(--lg-hl-w) + var(--lg-hl-r) * 3) / -2);
   --_g: calc(1 - var(--lg-gx));
 }
 
-body.lg-sel-bar.lg-hl-run.is-popout-modal .vertical-tab-nav-item.is-active {
+body.lg-sel-bar.lg-hl-run.is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *) {
   animation: none;
 }
 
-body.lg-sel-bar.theme-light:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).is-popout-modal .vertical-tab-nav-item.is-active .vertical-tab-nav-item-title::before,
-body.lg-sel-bar.theme-light:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).is-popout-modal .vertical-tab-nav-item.is-active .vertical-tab-nav-item-title::after {
+body.lg-sel-bar.theme-light:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *) .vertical-tab-nav-item-title::before,
+body.lg-sel-bar.theme-light:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)).is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *) .vertical-tab-nav-item-title::after {
   mix-blend-mode: normal;
   filter: saturate(1.25);
 }
@@ -3534,11 +3534,14 @@ body.is-mobile:is(.lg-slide,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.is-grab
 body.is-mobile:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar):not(.is-grabbing) .nav-files-container .tree-item-self.is-clickable:hover {
   position: relative;
   border-radius: var(--lg-tile-radius);
+}
+
+body.is-mobile:not(.lg-less-motion):is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar):not(.is-grabbing) .nav-files-container .tree-item-self.is-clickable:hover:where(body:not(.lg-notile-tree):not(.lg-nohl-tree) *) {
   animation: lg-flash var(--lg-flash-t) cubic-bezier(.3,0,.5,1) calc(var(--lg-slide-t) - .07s) 1 both;
 }
 
-body.is-mobile:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar):not(.is-grabbing) .nav-files-container .tree-item-self.is-clickable:hover::before,
-body.is-mobile:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar):not(.is-grabbing) .nav-files-container .tree-item-self.is-clickable:hover::after {
+body.is-mobile:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar):not(.is-grabbing) .nav-files-container .tree-item-self.is-clickable:hover:where(body:not(.lg-notile-tree):not(.lg-nohl-tree) *)::before,
+body.is-mobile:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar):not(.is-grabbing) .nav-files-container .tree-item-self.is-clickable:hover:where(body:not(.lg-notile-tree):not(.lg-nohl-tree) *)::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -3554,19 +3557,19 @@ body.is-mobile:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-s
   opacity: calc(var(--lg-hl-a) * var(--lg-fo));
 }
 
-body.is-mobile:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar):not(.is-grabbing) .nav-files-container .tree-item-self.is-clickable:hover::before {
+body.is-mobile:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar):not(.is-grabbing) .nav-files-container .tree-item-self.is-clickable:hover:where(body:not(.lg-notile-tree):not(.lg-nohl-tree) *)::before {
   inset: calc(var(--lg-hl-r) * -1);
   padding: calc(var(--lg-hl-w) + var(--lg-hl-r));
   filter: blur(var(--lg-hl-r));
   opacity: calc(var(--lg-hl-a) * var(--lg-hl-soft) * var(--lg-fo));
 }
 
-body.is-mobile.theme-light:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar):not(.is-grabbing) .nav-files-container .tree-item-self.is-clickable:hover::after {
+body.is-mobile.theme-light:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar):not(.is-grabbing) .nav-files-container .tree-item-self.is-clickable:hover:where(body:not(.lg-notile-tree):not(.lg-nohl-tree) *)::after {
   mix-blend-mode: normal;
   filter: saturate(1.25) brightness(.92);
 }
 
-body.is-mobile.theme-light:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar):not(.is-grabbing) .nav-files-container .tree-item-self.is-clickable:hover::before {
+body.is-mobile.theme-light:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar):not(.is-grabbing) .nav-files-container .tree-item-self.is-clickable:hover:where(body:not(.lg-notile-tree):not(.lg-nohl-tree) *)::before {
   mix-blend-mode: normal;
   filter: blur(var(--lg-hl-r)) saturate(1.25);
 }
@@ -3852,7 +3855,7 @@ body.lg-m-root-other:not(.lg-z.lg-z.lg-z.lg-z.lg-z).is-mobile .workspace .gistwi
   z-index: 0;
 }
 
-body.lg-m-root-other:not(.lg-z.lg-z.lg-z.lg-z.lg-z).is-mobile .workspace .gistwise-fab.is-phone {
+body.lg-m-root-other:not(.lg-z.lg-z.lg-z.lg-z.lg-z).is-mobile .workspace .gistwise-fab.is-phone:not(.is-raised) {
   z-index: 0;
 }
 
@@ -7972,8 +7975,8 @@ body:not(.lg-sel-bar):not(.is-grabbing) .tree-item-self.is-clickable:not(.is-act
   --_k: var(--lg-hover-k);
 }
 
-body.lg-hl-run.lg-hl-always:not(.is-focused) .nav-file-title.is-active,
-body.lg-hl-run.lg-hl-always:not(.is-focused).is-popout-modal .vertical-tab-nav-item.is-active {
+body.lg-hl-run.lg-hl-always:not(.is-focused) .nav-file-title.is-active:where(body:not(.lg-nohl-tree) *),
+body.lg-hl-run.lg-hl-always:not(.is-focused).is-popout-modal .vertical-tab-nav-item.is-active:where(body:not(.lg-nohl-settings) *) {
   animation-play-state: running;
 }
 
@@ -8485,7 +8488,7 @@ body.is-popout-window.lg-own-drag:not(.is-popout-modal):not(#lg-n) * {
 }
 
 body {
-  --lg-contract: "2.9";
+  --lg-contract: "2.10";
 }
 
 body.lg-veil-white {
@@ -8519,4 +8522,109 @@ body:is(.is-phone,.is-tablet) .gistwise-panel.is-phone:not(.is-active):not(.is-c
   border-color: transparent;
   -webkit-backdrop-filter: none;
   backdrop-filter: none;
+}
+
+@media (hover:hover) {
+  body:not(.is-mobile):not(.is-grabbing).is-popout-modal:not(.lg-notile-settings):not(.lg-sel-bar) .vertical-tab-nav-item:not(.is-active):hover {
+    position: relative;
+  }
+  body:not(.is-mobile):not(.is-grabbing).is-popout-modal:not(.lg-notile-settings):not(.lg-sel-bar) .vertical-tab-nav-item:not(.is-active):hover .vertical-tab-nav-item-title {
+    position: relative;
+    flex: 1;
+  }
+  body:not(.is-mobile):not(.is-grabbing):is(.lg-hl-run,.lg-hl-flash,.lg-hl-glow,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar) :is(body:not(.lg-notile-menu) .menu .menu-item.selected:hover:not(.is-label):not(.is-disabled),body:not(.lg-notile-prompt) .gistwise-item.is-selected,body:not(.lg-notile-prompt) .prompt .suggestion-item.is-selected,body:not(.lg-notile-prompt) .gcl-legend .gcl-row.gcl-row.is-selected,body.is-popout-modal:not(.lg-notile-settings) .vertical-tab-nav-item:not(.is-active):hover,body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover) {
+    --_k: 1;
+    --lg-tile-glow: inherit;
+  }
+  body:not(.is-mobile):not(.is-grabbing):is(.lg-hl-run,.lg-hl-flash,.lg-hl-glow,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar) :is(body:not(.lg-notile-menu) .menu .menu-item.selected:hover:not(.is-label):not(.is-disabled):where(body:not(.lg-nohl-menu):not(.lg-nohl-hover) *),body:not(.lg-notile-prompt) .gistwise-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .prompt .suggestion-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .gcl-legend .gcl-row.gcl-row.is-selected:where(body:not(.lg-nohl-legend) *),body.is-popout-modal:not(.lg-notile-settings) .vertical-tab-nav-item:not(.is-active):hover:where(body:not(.lg-nohl-settings):not(.lg-nohl-hover) *),body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover:where(body:not(.lg-nohl-tree):not(.lg-nohl-hover) *))::before,
+  body:not(.is-mobile):not(.is-grabbing):is(.lg-hl-run,.lg-hl-flash,.lg-hl-glow,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar) :is(body:not(.lg-notile-menu) .menu .menu-item.selected:hover:not(.is-label):not(.is-disabled):where(body:not(.lg-nohl-menu):not(.lg-nohl-hover) *),body:not(.lg-notile-prompt) .gistwise-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .prompt .suggestion-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .gcl-legend .gcl-row.gcl-row.is-selected:where(body:not(.lg-nohl-legend) *),body.is-popout-modal:not(.lg-notile-settings) .vertical-tab-nav-item:not(.is-active):hover:where(body:not(.lg-nohl-settings):not(.lg-nohl-hover) *),body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover:where(body:not(.lg-nohl-tree):not(.lg-nohl-hover) *))::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    padding: var(--lg-hl-w);
+    background: conic-gradient(from var(--lg-ga),transparent 0deg,var(--lg-hl-c1) 14deg,var(--lg-hl-c2) 24deg,var(--lg-hl-c3) 34deg,var(--lg-hl-c4) 44deg,var(--lg-hl-c5) 54deg,transparent 68deg,transparent 180deg, var(--lg-hl-c1) 194deg,var(--lg-hl-c2) 204deg,var(--lg-hl-c3) 214deg,var(--lg-hl-c4) 224deg,var(--lg-hl-c5) 234deg,transparent 248deg);
+    -webkit-mask: linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);
+    opacity: var(--lg-hl-a);
+    mix-blend-mode: screen;
+    z-index: 1;
+  }
+  body:not(.is-mobile):not(.is-grabbing):is(.lg-hl-run,.lg-hl-flash,.lg-hl-glow,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar) :is(body:not(.lg-notile-menu) .menu .menu-item.selected:hover:not(.is-label):not(.is-disabled):where(body:not(.lg-nohl-menu):not(.lg-nohl-hover) *),body:not(.lg-notile-prompt) .gistwise-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .prompt .suggestion-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .gcl-legend .gcl-row.gcl-row.is-selected:where(body:not(.lg-nohl-legend) *),body.is-popout-modal:not(.lg-notile-settings) .vertical-tab-nav-item:not(.is-active):hover:where(body:not(.lg-nohl-settings):not(.lg-nohl-hover) *),body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover:where(body:not(.lg-nohl-tree):not(.lg-nohl-hover) *))::before {
+    inset: calc(var(--lg-hl-r) * -1);
+    padding: calc(var(--lg-hl-w) + var(--lg-hl-r));
+    filter: blur(var(--lg-hl-r));
+    opacity: calc(var(--lg-hl-a) * var(--lg-hl-soft));
+  }
+  body:not(.is-mobile):not(.is-grabbing).theme-light:is(.lg-hl-run,.lg-hl-flash,.lg-hl-glow,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar) :is(body:not(.lg-notile-menu) .menu .menu-item.selected:hover:not(.is-label):not(.is-disabled):where(body:not(.lg-nohl-menu):not(.lg-nohl-hover) *),body:not(.lg-notile-prompt) .gistwise-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .prompt .suggestion-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .gcl-legend .gcl-row.gcl-row.is-selected:where(body:not(.lg-nohl-legend) *),body.is-popout-modal:not(.lg-notile-settings) .vertical-tab-nav-item:not(.is-active):hover:where(body:not(.lg-nohl-settings):not(.lg-nohl-hover) *),body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover:where(body:not(.lg-nohl-tree):not(.lg-nohl-hover) *))::before,
+  body:not(.is-mobile):not(.is-grabbing).theme-light:is(.lg-hl-run,.lg-hl-flash,.lg-hl-glow,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar) :is(body:not(.lg-notile-menu) .menu .menu-item.selected:hover:not(.is-label):not(.is-disabled):where(body:not(.lg-nohl-menu):not(.lg-nohl-hover) *),body:not(.lg-notile-prompt) .gistwise-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .prompt .suggestion-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .gcl-legend .gcl-row.gcl-row.is-selected:where(body:not(.lg-nohl-legend) *),body.is-popout-modal:not(.lg-notile-settings) .vertical-tab-nav-item:not(.is-active):hover:where(body:not(.lg-nohl-settings):not(.lg-nohl-hover) *),body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover:where(body:not(.lg-nohl-tree):not(.lg-nohl-hover) *))::after {
+    mix-blend-mode: normal;
+    filter: saturate(1.25) brightness(.92);
+  }
+  body:not(.is-mobile):not(.is-grabbing).theme-light:is(.lg-hl-run,.lg-hl-flash,.lg-hl-glow,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar) :is(body:not(.lg-notile-menu) .menu .menu-item.selected:hover:not(.is-label):not(.is-disabled):where(body:not(.lg-nohl-menu):not(.lg-nohl-hover) *),body:not(.lg-notile-prompt) .gistwise-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .prompt .suggestion-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .gcl-legend .gcl-row.gcl-row.is-selected:where(body:not(.lg-nohl-legend) *),body.is-popout-modal:not(.lg-notile-settings) .vertical-tab-nav-item:not(.is-active):hover:where(body:not(.lg-nohl-settings):not(.lg-nohl-hover) *),body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover:where(body:not(.lg-nohl-tree):not(.lg-nohl-hover) *))::before {
+    filter: blur(var(--lg-hl-r)) saturate(1.25);
+  }
+  body:not(.is-mobile):not(.is-grabbing).lg-hl-glow:not(.lg-sel-bar) :is(body:not(.lg-notile-menu) .menu .menu-item.selected:hover:not(.is-label):not(.is-disabled):where(body:not(.lg-nohl-menu):not(.lg-nohl-hover) *),body:not(.lg-notile-prompt) .gistwise-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .prompt .suggestion-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .gcl-legend .gcl-row.gcl-row.is-selected:where(body:not(.lg-nohl-legend) *),body.is-popout-modal:not(.lg-notile-settings) .vertical-tab-nav-item:not(.is-active):hover:where(body:not(.lg-nohl-settings):not(.lg-nohl-hover) *),body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover:where(body:not(.lg-nohl-tree):not(.lg-nohl-hover) *))::before,
+  body:not(.is-mobile):not(.is-grabbing).lg-hl-glow:not(.lg-sel-bar) :is(body:not(.lg-notile-menu) .menu .menu-item.selected:hover:not(.is-label):not(.is-disabled):where(body:not(.lg-nohl-menu):not(.lg-nohl-hover) *),body:not(.lg-notile-prompt) .gistwise-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .prompt .suggestion-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .gcl-legend .gcl-row.gcl-row.is-selected:where(body:not(.lg-nohl-legend) *),body.is-popout-modal:not(.lg-notile-settings) .vertical-tab-nav-item:not(.is-active):hover:where(body:not(.lg-nohl-settings):not(.lg-nohl-hover) *),body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover:where(body:not(.lg-nohl-tree):not(.lg-nohl-hover) *))::after {
+    background: linear-gradient(90deg,var(--lg-hl-c1),var(--lg-hl-c2),var(--lg-hl-c3),var(--lg-hl-c4),var(--lg-hl-c5));
+  }
+  body:not(.is-mobile):not(.is-grabbing).lg-hl-run:not(.lg-sel-bar) :is(body:not(.lg-notile-menu) .menu .menu-item.selected:hover:not(.is-label):not(.is-disabled):where(body:not(.lg-nohl-menu):not(.lg-nohl-hover) *),body:not(.lg-notile-prompt) .gistwise-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .prompt .suggestion-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .gcl-legend .gcl-row.gcl-row.is-selected:where(body:not(.lg-nohl-legend) *),body.is-popout-modal:not(.lg-notile-settings) .vertical-tab-nav-item:not(.is-active):hover:where(body:not(.lg-nohl-settings):not(.lg-nohl-hover) *),body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover:where(body:not(.lg-nohl-tree):not(.lg-nohl-hover) *)) {
+    animation: lg-ga var(--lg-hl-t) linear infinite;
+  }
+  body:not(.is-mobile):not(.is-grabbing).lg-hl-run:not(.lg-sel-bar):not(.is-focused):not(.lg-hl-always) :is(body:not(.lg-notile-menu) .menu .menu-item.selected:hover:not(.is-label):not(.is-disabled):where(body:not(.lg-nohl-menu):not(.lg-nohl-hover) *),body:not(.lg-notile-prompt) .gistwise-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .prompt .suggestion-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .gcl-legend .gcl-row.gcl-row.is-selected:where(body:not(.lg-nohl-legend) *),body.is-popout-modal:not(.lg-notile-settings) .vertical-tab-nav-item:not(.is-active):hover:where(body:not(.lg-nohl-settings):not(.lg-nohl-hover) *),body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover:where(body:not(.lg-nohl-tree):not(.lg-nohl-hover) *)) {
+    animation-play-state: paused;
+  }
+  body:not(.is-mobile):not(.is-grabbing):is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar) :is(body:not(.lg-notile-menu) .menu .menu-item.selected:hover:not(.is-label):not(.is-disabled):where(body:not(.lg-nohl-menu):not(.lg-nohl-hover) *),body:not(.lg-notile-prompt) .gistwise-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .prompt .suggestion-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .gcl-legend .gcl-row.gcl-row.is-selected:where(body:not(.lg-nohl-legend) *),body.is-popout-modal:not(.lg-notile-settings) .vertical-tab-nav-item:not(.is-active):hover:where(body:not(.lg-nohl-settings):not(.lg-nohl-hover) *),body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover:where(body:not(.lg-nohl-tree):not(.lg-nohl-hover) *)) {
+    animation: lg-flash var(--lg-flash-t) cubic-bezier(.3,0,.5,1) 1 both;
+  }
+  body:not(.is-mobile):not(.is-grabbing):is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar) :is(body:not(.lg-notile-menu) .menu .menu-item.selected:hover:not(.is-label):not(.is-disabled):where(body:not(.lg-nohl-menu):not(.lg-nohl-hover) *),body:not(.lg-notile-prompt) .gistwise-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .prompt .suggestion-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .gcl-legend .gcl-row.gcl-row.is-selected:where(body:not(.lg-nohl-legend) *),body.is-popout-modal:not(.lg-notile-settings) .vertical-tab-nav-item:not(.is-active):hover:where(body:not(.lg-nohl-settings):not(.lg-nohl-hover) *),body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover:where(body:not(.lg-nohl-tree):not(.lg-nohl-hover) *))::after {
+    opacity: calc(var(--lg-hl-a) * var(--lg-fo));
+  }
+  body:not(.is-mobile):not(.is-grabbing):is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar) :is(body:not(.lg-notile-menu) .menu .menu-item.selected:hover:not(.is-label):not(.is-disabled):where(body:not(.lg-nohl-menu):not(.lg-nohl-hover) *),body:not(.lg-notile-prompt) .gistwise-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .prompt .suggestion-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .gcl-legend .gcl-row.gcl-row.is-selected:where(body:not(.lg-nohl-legend) *),body.is-popout-modal:not(.lg-notile-settings) .vertical-tab-nav-item:not(.is-active):hover:where(body:not(.lg-nohl-settings):not(.lg-nohl-hover) *),body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover:where(body:not(.lg-nohl-tree):not(.lg-nohl-hover) *))::before {
+    opacity: calc(var(--lg-hl-a) * var(--lg-hl-soft) * var(--lg-fo));
+  }
+  body:not(.is-mobile):not(.is-grabbing).lg-less-motion:is(.lg-hl-run,.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)):not(.lg-sel-bar) :is(body:not(.lg-notile-menu) .menu .menu-item.selected:hover:not(.is-label):not(.is-disabled):where(body:not(.lg-nohl-menu):not(.lg-nohl-hover) *),body:not(.lg-notile-prompt) .gistwise-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .prompt .suggestion-item.is-selected:where(body:not(.lg-nohl-prompt) *),body:not(.lg-notile-prompt) .gcl-legend .gcl-row.gcl-row.is-selected:where(body:not(.lg-nohl-legend) *),body.is-popout-modal:not(.lg-notile-settings) .vertical-tab-nav-item:not(.is-active):hover:where(body:not(.lg-nohl-settings):not(.lg-nohl-hover) *),body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover:where(body:not(.lg-nohl-tree):not(.lg-nohl-hover) *)) {
+    animation: none;
+  }
+  body:not(.is-mobile):not(.is-grabbing).lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover) {
+    position: relative;
+  }
+  body:not(.is-mobile):not(.is-grabbing).lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover:where(body:not(.lg-nohl-tree):not(.lg-nohl-hover) *)) {
+    animation: lg-flash var(--lg-flash-t) cubic-bezier(.3,0,.5,1) 1 both;
+  }
+  body:not(.is-mobile):not(.is-grabbing).lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover:where(body:not(.lg-nohl-tree):not(.lg-nohl-hover) *))>.tree-item-inner::before,
+  body:not(.is-mobile):not(.is-grabbing).lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover:where(body:not(.lg-nohl-tree):not(.lg-nohl-hover) *))>.tree-item-inner::after {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    pointer-events: none;
+    inset-inline: -600px;
+    height: calc(var(--lg-hl-w) + var(--lg-hl-r) * 3);
+    --_bw: 230px;
+    --_g: var(--lg-gx);
+    background: linear-gradient(90deg,transparent,var(--lg-hl-c1) 18%,var(--lg-hl-c2) 34%,var(--lg-hl-c3) 50%,var(--lg-hl-c4) 66%,var(--lg-hl-c5) 82%,transparent) no-repeat;
+    background-size: var(--_bw) 100%;
+    background-position: calc((520px - var(--_bw)) * (1 - var(--_g)) + (100% + var(--_bw) - 520px) * var(--_g)) 0;
+    -webkit-mask: linear-gradient(180deg,transparent,rgb(0 0 0 / calc(var(--lg-hl-soft) * .55)) calc(50% - var(--lg-hl-w) / 2),#000 calc(50% - var(--lg-hl-w) / 2),#000 calc(50% + var(--lg-hl-w) / 2),rgb(0 0 0 / calc(var(--lg-hl-soft) * .55)) calc(50% + var(--lg-hl-w) / 2),transparent);
+    mask: linear-gradient(180deg,transparent,rgb(0 0 0 / calc(var(--lg-hl-soft) * .55)) calc(50% - var(--lg-hl-w) / 2),#000 calc(50% - var(--lg-hl-w) / 2),#000 calc(50% + var(--lg-hl-w) / 2),rgb(0 0 0 / calc(var(--lg-hl-soft) * .55)) calc(50% + var(--lg-hl-w) / 2),transparent);
+    opacity: calc(var(--lg-hl-a) * var(--lg-fo));
+    mix-blend-mode: screen;
+  }
+  body:not(.is-mobile):not(.is-grabbing).lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover:where(body:not(.lg-nohl-tree):not(.lg-nohl-hover) *))>.tree-item-inner::before {
+    top: calc((var(--lg-hl-w) + var(--lg-hl-r) * 3) / -2);
+  }
+  body:not(.is-mobile):not(.is-grabbing).lg-sel-bar:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover:where(body:not(.lg-nohl-tree):not(.lg-nohl-hover) *))>.tree-item-inner::after {
+    bottom: calc((var(--lg-hl-w) + var(--lg-hl-r) * 3) / -2);
+    --_g: calc(1 - var(--lg-gx));
+  }
+  body:not(.is-mobile):not(.is-grabbing).lg-sel-bar.theme-light:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover:where(body:not(.lg-nohl-tree):not(.lg-nohl-hover) *))>.tree-item-inner::before,
+  body:not(.is-mobile):not(.is-grabbing).lg-sel-bar.theme-light:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover:where(body:not(.lg-nohl-tree):not(.lg-nohl-hover) *))>.tree-item-inner::after {
+    mix-blend-mode: normal;
+    filter: saturate(1.25);
+  }
+  body:not(.is-mobile):not(.is-grabbing).lg-sel-bar.lg-less-motion:is(.lg-hl-flash,:where(body):not(.lg-v1,.lg-v2,.lg-v3)) :is(body:not(.lg-notile-tree) .tree-item-self.is-clickable:not(.is-active):hover:where(body:not(.lg-nohl-tree):not(.lg-nohl-hover) *)) {
+    animation: none;
+  }
 }

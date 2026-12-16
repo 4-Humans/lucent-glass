@@ -2,6 +2,14 @@
 
 What changed in each version of Lucent Glass, newest first. The same notes are on the [Releases](https://github.com/4-Humans/lucent-glass/releases) page.
 
+## 0.9.4 (2026-12-16)
+
+- **GistWise search button on phones.** The magnifier stays under your note, so a tap goes to the text. Hold it, and it comes up over the note.
+- **Glow under the mouse.** On a computer, the menu item or file under the mouse glows the way the selected one does: flash, running or steady, as set in Lucent Glass Studio.
+- **Glow in lists.** The chosen result in GistWise, the command palette, the quick switcher and other pick-lists glows the same way. So do the settings section under the mouse and the chosen line of Graph Color Legend.
+- **Choose where it glows.** With Lucent Glass Studio 0.9.4 you can turn the coloured edge off in each of these places on its own. The highlight stays.
+- **Less motion.** With Less motion on, the edge of the open note shows at once instead of fading in.
+
 ## 0.9.3 (2026-12-16)
 
 - **Your exact accent colour.** Lucent Glass Studio 0.9.3 can now turn off the darker accent fills (Text and colour → Readable text on accent): fills then keep your exact accent colour, with white or black text by its lightness.
